@@ -172,5 +172,197 @@
     </section>
 
 
-    @include('sections.contact')
+    {{-- SERVICES / VAT SOLUTIONS SECTION --}}
+    <section id="services" class="services-section py-5 py-lg-6">
+        <div class="container">
+
+            {{-- Title + Subtitle --}}
+            <div class="text-center mb-4 mb-lg-5">
+                <h2 class="services-title">
+                    Comprehensive <span>VAT Solutions</span>
+                </h2>
+                <p class="services-subtitle mx-auto">
+                    From registration to audit defense, we provide end-to-end VAT consultancy
+                    services tailored for complex cross-border operations.
+                </p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+
+                {{-- Card 1 --}}
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-badge">Most Popular</div>
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-file-signature"></i>
+                        </div>
+
+                        <h5 class="service-card-title">VAT Registration Services</h5>
+                        <p class="service-card-text">
+                            Complete VAT registration across EU and international
+                            jurisdictions with ongoing compliance monitoring.
+                        </p>
+
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> Multi-jurisdiction registration</li>
+                            <li><i class="fa-solid fa-check"></i> Threshold monitoring</li>
+                            <li><i class="fa-solid fa-check"></i> Compliance calendar setup</li>
+                            <li><i class="fa-solid fa-check"></i> Registration maintenance</li>
+                        </ul>
+
+                        <a href="#contact" class="btn btn-service">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+                {{-- Card 2 --}}
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="service-card">
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+
+                        <h5 class="service-card-title">Strategic VAT Advisory</h5>
+                        <p class="service-card-text">
+                            Expert guidance on VAT optimization, structuring and risk
+                            mitigation for complex cross-border operations.
+                        </p>
+
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> VAT health checks</li>
+                            <li><i class="fa-solid fa-check"></i> Optimization strategies</li>
+                            <li><i class="fa-solid fa-check"></i> Risk assessments</li>
+                            <li><i class="fa-solid fa-check"></i> Regulatory updates</li>
+                        </ul>
+
+                        <a href="#contact" class="btn btn-service">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+                {{-- Card 3 --}}
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-badge">Most Popular</div>
+
+                        <div class="service-icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+
+                        <h5 class="service-card-title">VAT Audit Defense</h5>
+                        <p class="service-card-text">
+                            Professional representation and defense during VAT audits
+                            with comprehensive documentation support.
+                        </p>
+
+                        <ul class="service-list">
+                            <li><i class="fa-solid fa-check"></i> Audit representation</li>
+                            <li><i class="fa-solid fa-check"></i> Documentation review</li>
+                            <li><i class="fa-solid fa-check"></i> Penalty mitigation</li>
+                            <li><i class="fa-solid fa-check"></i> Appeal support</li>
+                        </ul>
+
+                        <a href="#contact" class="btn btn-service">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    {{-- CUSTOM VAT SOLUTION SECTION --}}
+    <section class="custom-solution-section">
+        <div class="container">
+            <div class="custom-solution-box">
+                <div class="row align-items-center gy-3">
+                    <div class="col-lg-8">
+                        <h3 class="custom-sol-title">Need a Custom VAT Solution?</h3>
+                        <p class="custom-sol-text">
+                            Every Business has unique VAT challenges. Our experts design
+                            tailored solutions that address your specific cross-border
+                            compliance needs.
+                        </p>
+
+                        <ul class="custom-sol-list">
+                            <li>Bespoke compliance frameworks</li>
+                            <li>Industry-specific solutions</li>
+                            <li>Ongoing strategic support</li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="#contact" class="btn btn-discuss">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>Discuss Your Needs</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    {{-- PROFESSIONAL VAT SOLUTIONS HEADING --}}
+    <section class="pro-vat-section">
+        <div class="container text-center">
+            <h2 class="pro-vat-title">
+                Professional <span>VAT Solutions</span>
+            </h2>
+            <p class="pro-vat-subtitle mx-auto">
+                Expert guidance for complex cross-border VAT compliance and strategic
+                optimization.
+            </p>
+        </div>
+    </section>
+
+
+    {{-- BOTTOM INFO STRIP --}}
+    <section class="bottom-info-section">
+        <div class="container">
+            <div class="row gy-4 align-items-start">
+                {{-- Left: logo + about text --}}
+                <div class="col-12 col-md-5 col-lg-5">
+                    <div class="bottom-logo-wrap">
+                        {{-- এখানে তোমার original logo path দাও --}}
+                        <img src="{{ asset('images/logo.png') }}" alt="Next Step Solution">
+                    </div>
+                    <p class="bottom-about-text">
+                        Expert cross-border VAT consultancy services helping CFOs and Finance Directors
+                        navigate complex regulations and mitigate compliance risks.
+                    </p>
+                </div>
+
+                {{-- Middle: Services --}}
+                <div class="col-6 col-md-3 col-lg-3">
+                    <h5 class="bottom-heading">Services</h5>
+                    <ul class="bottom-list">
+                        <li>VAT Registration</li>
+                        <li>Strategic Advisory</li>
+                        <li>Audit Defense</li>
+                        <li>Compliance Review</li>
+                    </ul>
+                </div>
+
+                {{-- Right: Contact --}}
+                <div class="col-6 col-md-4 col-lg-4">
+                    <h5 class="bottom-heading">Contact</h5>
+                    <ul class="bottom-list">
+                        <li>+ 11 22 3333 4444</li>
+                        <li>yourmail@gmail.com</li>
+                        <li>Dhaka</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
 @endsection
