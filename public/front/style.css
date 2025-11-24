@@ -1,0 +1,333 @@
+/* public/front/style.css */
+
+/* ---------- GLOBAL ---------- */
+:root {
+    --ns-green: #23c46a;
+    --ns-dark: #041927;
+    --ns-text-muted: #c7d6ea;
+    --ns-border: #e5e9f0;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background-color: var(--ns-dark);
+    color: #ffffff;
+}
+
+/* ---------- NAVBAR (WHITE TOP BAR) ---------- */
+
+.navbar-top {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--ns-border);
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+.navbar-top .navbar-brand img {
+    height: 60px;
+}
+
+.navbar-top .nav-link {
+    font-weight: 500;
+    color: var(--ns-green);
+    padding-left: 1.2rem;
+    padding-right: 1.2rem;
+}
+
+.navbar-top .nav-link:hover,
+.navbar-top .nav-link:focus {
+    color: var(--ns-green);
+}
+
+.navbar-top .btn-top-cta {
+    color: #23c46a;
+    padding: 0.45rem 1.4rem;
+    font-weight: 600;
+    background-color: #ffffff;
+    border: 1px solid var(--ns-green);
+}
+
+.navbar-top .btn-top-cta:hover {
+    filter: brightness(0.95);
+}
+
+/* ---------- HERO SECTION ---------- */
+
+.hero-section {
+    position: relative;
+    padding: 50px 0px;
+    height: 500px ;
+    color: #ffffff;
+
+    /* background image + dark overlay  */
+    background:
+        linear-gradient(90deg,
+            rgba(4, 25, 39, 0.93) 0%,
+            rgba(4, 25, 39, 0.93) 55%,
+            rgba(4, 25, 39, 0.75) 80%,
+            rgba(4, 25, 39, 0.55) 100%),
+        url("/images/hero-bg.jpg") center center / cover no-repeat;
+}
+
+.hero-title {
+    font-size: 3.4rem;
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: 0.02em;
+}
+
+.hero-highlight {
+    color: var(--ns-green);
+}
+
+.hero-text {
+    margin-top: 1.75rem;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--ns-text-muted);
+    max-width: 520px;
+}
+
+.hero-buttons {
+    margin-top: 2.2rem;
+    gap: 1rem;
+}
+
+.btn-hero-main {
+    padding: 0.9rem 2.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    background-color: var(--ns-green);
+    border: 2px solid var(--ns-green);
+    color: #ffffff;
+    transition: all 0.25s ease-in-out;
+}
+
+.btn-hero-main:hover {
+    background-color: transparent;
+    color: #ffffff !important;
+    border-color: var(--ns-green);
+}
+
+.btn-hero-secondary {
+    padding: 0.9rem 2.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    border: 2px solid #ffffff;
+    background: transparent;
+    color: #ffffff;
+}
+
+.btn-hero-secondary:hover {
+    background-color: #ffffff;
+    color: var(--ns-dark);
+}
+
+/* ---------- HERO IMAGE CARD (RIGHT SIDE) ---------- */
+
+.hero-photo-outer {
+    max-width: 714px;
+    margin-left: auto;
+    border-radius: 62px;
+    background-color: var(--ns-green);
+    padding: 0 0 18px 16px;    /* top=0, right=0, bottom=18, left=16 */
+    display: inline-block;
+}
+
+.hero-photo-inner {
+    border-radius: 62px;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.hero-photo-inner img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 62px;
+}
+
+
+/* ---------- HIDDEN COSTS SECTION ---------- */
+
+.cost-section {
+    background-color: #f5f7fb;
+    color: #111827;
+}
+
+.cost-title {
+    font-size: 2.1rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.cost-title span {
+    color: var(--ns-green);
+}
+
+.cost-subtitle {
+    max-width: 720px;
+    font-size: 0.98rem;
+    line-height: 1.6;
+    color: #6b7280;
+}
+
+/* Cards */
+
+.cost-card {
+    background-color: #ffffff;
+    border-radius: 18px;
+    padding: 1.75rem 1.5rem 1.5rem;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover effect like Figma */
+.cost-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 28px 60px rgba(15, 23, 42, 0.18);
+}
+
+
+.cost-card-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 999px;
+    background-color: rgba(35, 196, 106, 0.22);
+    margin-bottom: 1.25rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cost-card-icon i {
+    font-size: 22px;
+    color: var(--ns-green);
+}
+
+.cost-card-title {
+    font-size: 1.02rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+}
+
+.cost-card-text {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #4b5563;
+}
+
+/* Risk Impact footer */
+
+.cost-card-foot {
+    margin-top: auto;
+    background-color: #d8f4e5;
+    border-radius: 10px;
+    padding: 0.6rem 0.75rem;
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+.cost-card-foot-label {
+    font-weight: 600;
+    display: block;
+}
+
+/* Small tweak for mobile */
+
+@media (max-width: 575.98px) {
+    .cost-title {
+        font-size: 1.6rem;
+    }
+}
+
+
+
+/* ---------- BLUE CTA SECTION ---------- */
+
+.cta-section {
+    background-color: #f5f7fb; /* চাইলে pure white (#ffffff) করতে পারো */
+}
+
+.vat-cta-box {
+    background-color: #0f5eb8;
+    color: #ffffff;
+    border-radius: 26px;
+    padding: 32px 16px 40px;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.18);
+}
+
+.vat-cta-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 0.6rem;
+}
+
+.vat-cta-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 1.6rem;
+    color: #e3efff;
+}
+
+/* CTA button */
+
+.btn-cta-white {
+    display: inline-block;
+    padding: 0.8rem 1.9rem;
+    border-radius: 999px;
+    background-color: #ffffff;
+    color: #0f5eb8;
+    font-weight: 600;
+    border: none;
+    font-size: 0.95rem;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-cta-white:hover {
+    background-color: #e6f0ff;
+    color: #0b4a90;
+    text-decoration: none;
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+
+@media (max-width: 991.98px) {
+    .hero-section {
+        padding-top: 70px;
+        padding-bottom: 60px;
+        text-align: center;
+    }
+
+    .hero-text {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-photo-outer {
+        margin: 40px auto 0;
+    }
+
+    .navbar-top .nav-link {
+        padding-left: 0.75rem;
+        padding-right: 0.75rem;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .hero-title {
+        font-size: 2.4rem;
+    }
+}
